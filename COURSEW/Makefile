@@ -14,4 +14,4 @@ temp_functions.o: temp_functions.c temp_functions.h
 	$(CC) $(CFLAGS) -c temp_functions.c
 
 clean:
-	rm -f *.o $(TARGET)
+	-del /Q *.o $(TARGET).exe
